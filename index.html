@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Spiral — Studio-grade Interactive Site</title>
+  <meta name="description" content="Spiral — OFFBRAND-style motion site with clean white aesthetic and premium interactions." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Custom cursor (B6) -->
+  <div id="cursor"></div>
+
+  <!-- NAV -->
+  <header class="nav">
+    <a href="#hero" class="brand">
+      <img src="assets/logo.svg" alt="Spiral" width="28" height="28" />
+      <span>Spiral</span>
+    </a>
+    <nav class="links">
+      <a href="#features">Features</a>
+      <a href="#work">Work / Clients</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#contact" class="btn magnetic">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section id="hero" class="section hero">
+      <div class="hero__text">
+        <div class="pill reveal">Brand-first Motion Sites</div>
+        <h1 class="split">We craft <em>high-impact</em> interactive experiences for bold brands.</h1>
+        <p class="lead reveal">Offbrand-level storytelling, silky micro-interactions, and performance built in. This is <strong>Spiral</strong>.</p>
+        <div class="cta reveal">
+          <a href="#work" class="btn primary magnetic">See our work</a>
+          <a href="#contact" class="btn ghost magnetic">Start a project</a>
+        </div>
+        <div class="cred reveal">
+          Trusted by teams in luxury retail, watchmaking, and design.
+        </div>
+      </div>
+      <div class="hero__visual">
+        <div class="phone">
+          <div class="glow"></div>
+          <div class="screen">
+            <div class="reel"></div>
+            <div class="reel alt"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURES -->
+    <section id="features" class="section features">
+      <h2 class="h2">Beautiful, interactive features</h2>
+      <div class="grid">
+        <article class="card reveal"><h3>B1. Kinetic headline</h3><p>Split-text entrances and playful scrambles.</p></article>
+        <article class="card reveal"><h3>B2. Scroll scenes</h3><p>GSAP ScrollTrigger pins, parallax, and reveals.</p></article>
+        <article class="card reveal"><h3>B3. Magnetic hovers</h3><p>Buttons and cards subtly pull to the cursor.</p></article>
+        <article class="card reveal"><h3>B4. Smooth scroll</h3><p>Lenis-style easing for a premium feel.</p></article>
+        <article class="card reveal"><h3>B5. Grid morph</h3><p>Work tiles expand into rich case studies.</p></article>
+        <article class="card reveal"><h3>B6. Cursor FX</h3><p>Custom cursor with context states.</p></article>
+      </div>
+    </section>
+
+    <!-- WORK / CLIENTS -->
+    <section id="work" class="section work">
+      <div class="work__head">
+        <h2 class="h2">Selected work & clients</h2>
+        <p class="muted">Tap a tile to expand. This is the morph effect (Flip).</p>
+      </div>
+      <div class="tiles">
+        <article class="work-card reveal">
+          <div class="thumb a"></div>
+          <div class="meta"><h3>Rolex Service</h3><p>Luxury retail — performance & storytelling.</p></div>
+        </article>
+        <article class="work-card reveal">
+          <div class="thumb b"></div>
+          <div class="meta"><h3>Harrods CPO</h3><p>Certified pre-owned program design system.</p></div>
+        </article>
+        <article class="work-card reveal">
+          <div class="thumb c"></div>
+          <div class="meta"><h3>Chronoscope UI</h3><p>Data-rich motion for timekeeping tools.</p></div>
+        </article>
+        <article class="work-card reveal">
+          <div class="thumb d"></div>
+          <div class="meta"><h3>Spiral Studio</h3><p>Our internal galaxy visual language.</p></div>
+        </article>
+      </div>
+      <!-- Expanded case overlay (template) -->
+      <div id="case-overlay" class="case-overlay" hidden>
+        <button class="case-close btn ghost magnetic">Close</button>
+        <div class="case-body">
+          <h3 class="case-title">Case Title</h3>
+          <p class="case-desc">Case description goes here. Replace with your project story, goals, constraints, and outcomes.</p>
+          <ul class="case-points">
+            <li>Goal-oriented narrative</li>
+            <li>Motion prototypes</li>
+            <li>Performance metrics</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRICING -->
+    <section id="pricing" class="section pricing">
+      <h2 class="h2">Simple, transparent pricing</h2>
+      <div class="plans">
+        <article class="plan card reveal">
+          <header><h3>Starter</h3><div class="price">£1,950</div></header>
+          <ul>
+            <li>One-page site (A3 layout)</li>
+            <li>Motion pack B1–B4</li>
+            <li>Basic analytics & SEO</li>
+          </ul>
+          <a href="#contact" class="btn magnetic">Choose Starter</a>
+        </article>
+        <article class="plan card featured reveal">
+          <header><h3>Pro</h3><div class="price">£3,900</div></header>
+          <ul>
+            <li>Up to 5 pages</li>
+            <li>Full motion (B1–B6)</li>
+            <li>Case study template</li>
+          </ul>
+          <a href="#contact" class="btn primary magnetic">Choose Pro</a>
+        </article>
+        <article class="plan card reveal">
+          <header><h3>Elite</h3><div class="price">£7,500</div></header>
+          <ul>
+            <li>Unlimited pages</li>
+            <li>3D / WebGL options</li>
+            <li>Priority support</li>
+          </ul>
+          <a href="#contact" class="btn magnetic">Choose Elite</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section contact">
+      <div class="contact__card card">
+        <h2 class="h2">Tell us about your project</h2>
+        <form id="contact-form">
+          <input required placeholder="Your name" />
+          <input type="email" required placeholder="Email" />
+          <textarea rows="4" placeholder="What do you want to build?"></textarea>
+          <button class="btn primary magnetic" type="submit">Send</button>
+        </form>
+      </div>
+      <div class="contact__pitch card">
+        <h3>What you’ll get</h3>
+        <ul>
+          <li>Brand-first design & motion</li>
+          <li>Performance grade implementations</li>
+          <li>Clean handoff & documentation</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Spiral. All rights reserved.</p>
+    <div class="f-links">
+      <a href="#features">Features</a>
+      <a href="#work">Work</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </footer>
+
+  <!-- LIBS -->
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/Flip.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.43/bundled/lenis.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/split-type@0.3.3/dist/index.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
